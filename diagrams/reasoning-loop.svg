@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="186" viewBox="0 0 640 186" role="img" aria-labelledby="title desc">
+<title id="title">Reasoning as a testable loop</title><desc id="desc">A representation feeds an inference method. Evidence checks the output and suggests revisions to the representation.</desc>
+<rect width="640" height="186" rx="14" fill="#eff7fa"/>
+<g stroke="#154867" stroke-width="2" fill="#fff">
+<rect x="20" y="28" width="173" height="62" rx="10"/><rect x="233" y="28" width="174" height="62" rx="10"/><rect x="447" y="28" width="173" height="62" rx="10"/>
+<path fill="none" d="M193 61H228m-8-7 8 7-8 7 M407 61H442m-8-7 8 7-8 7 M534 90v55H107V95m-7 9 7-9 7 9"/>
+</g><g font-family="system-ui,sans-serif" font-size="18" text-anchor="middle" fill="#102b3a">
+<text x="106" y="65">Representation</text><text x="320" y="65">Inference</text><text x="534" y="65">Evidence</text><text x="321" y="171" font-size="16">Revise assumptions when the result fails</text>
+</g></svg>

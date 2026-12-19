@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md",
+    "part": "Start"
+  },
+  {
+    "title": "1. The Intelligent Computer",
+    "file": "docs/01.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "2. Semantic Nets and Description Matching",
+    "file": "docs/02.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "3. Generate and Test, Means-Ends Analysis, and Problem Reduction",
+    "file": "docs/03.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "4. Nets and Basic Search",
+    "file": "docs/04.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "5. Nets and Optimal Search",
+    "file": "docs/05.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "6. Trees and Adversarial Search",
+    "file": "docs/06.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "7. Rules and Rule Chaining",
+    "file": "docs/07.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "8. Rules, Substrates, and Cognitive Modeling",
+    "file": "docs/08.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "9. Frames and Inheritance",
+    "file": "docs/09.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "10. Frames and Commonsense",
+    "file": "docs/10.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "11. Propagating numeric constraints",
+    "file": "docs/11.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "12. Propagating symbolic constraints",
+    "file": "docs/12.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "13. Logic and proofs by resolution",
+    "file": "docs/13.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "14. Backtracking and maintained beliefs",
+    "file": "docs/14.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "15. Planning with symbolic actions",
+    "file": "docs/15.md",
+    "part": "I · Representations and methods"
+  },
+  {
+    "title": "16. Learning from contrasts",
+    "file": "docs/16.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "17. Learning through explanations",
+    "file": "docs/17.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "18. Repairing knowledge after mistakes",
+    "file": "docs/18.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "19. Learning from remembered cases",
+    "file": "docs/19.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "20. Managing sets of possible concepts",
+    "file": "docs/20.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "21. Learning by Building Identification Trees",
+    "file": "docs/21.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "22. Learning by Training Neural Nets",
+    "file": "docs/22.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "23. Learning by Training Perceptrons",
+    "file": "docs/23.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "24. Learning by Training Approximation Nets",
+    "file": "docs/24.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "25. Learning by Simulating Evolution",
+    "file": "docs/25.md",
+    "part": "II · Learning and regularity recognition"
+  },
+  {
+    "title": "26. Recognizing Objects",
+    "file": "docs/26.md",
+    "part": "III · Vision and language"
+  },
+  {
+    "title": "27. Describing Images",
+    "file": "docs/27.md",
+    "part": "III · Vision and language"
+  },
+  {
+    "title": "28. Expressing Language Constraints",
+    "file": "docs/28.md",
+    "part": "III · Vision and language"
+  },
+  {
+    "title": "29. Responding to Questions and Commands",
+    "file": "docs/29.md",
+    "part": "III · Vision and language"
+  },
+  {
+    "title": "Appendix: Relational Databases",
+    "file": "docs/app-a.md",
+    "part": "Appendix"
+  },
+  {
+    "title": "Edition and references",
+    "file": "docs/references.md",
+    "part": "References"
+  }
+]
